@@ -2,7 +2,7 @@ package Music::Drummer;
 
 # ABSTRACT: Use MIDI::Drummer::Tiny
 
-our $VERSION = '0.7102';
+our $VERSION = '0.7103';
 
 use parent 'MIDI::Drummer::Tiny';
 
